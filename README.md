@@ -83,3 +83,11 @@ Notes:
 | --- | --- | --- |
 | `INSTALL_SP-eed_Calc_PA_KML.zip` | Single EXE plus web-map assets and demo files | `INSTALL_SP-eed_Calc_PA_KML/bin/SP-eed_Calc_PA_KML.exe` |
 | `INSTALL_SP-UFDR-INFO.zip` | .NET 8 Windows app with DLL/runtime files | `INSTALL_SP-UFDR-INFO/net8.0-windows/SP-UFDR-INFO.exe` |
+
+## Downloads
+
+| Scope | Badge |
+| --- | --- |
+| All | ![Total downloads](https://img.shields.io/github/downloads/cybersecurity-packet/Public-Tools-Downloads/total?label=) |
+| `INSTALL_SP-eed_Calc_PA_KML.zip` | ![Downloads for INSTALL_SP-eed_Calc_PA_KML.zip](https://img.shields.io/github/downloads/cybersecurity-packet/Public-Tools-Downloads/latest/INSTALL_SP-eed_Calc_PA_KML.zip?label=&displayAssetName=false) |
+| `INSTALL_SP-UFDR-INFO.zip` | ![Downloads for INSTALL_SP-UFDR-INFO.zip](https://img.shields.io/github/downloads/cybersecurity-packet/Public-Tools-Downloads/latest/INSTALL_SP-UFDR-INFO.zip?label=&displayAssetName=false) |
